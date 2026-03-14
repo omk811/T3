@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>علامة التنصيص — الصف الخامس</title>
+<title>مراجعة علامة التنصيص — الصف الخامس</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap');
 
@@ -23,20 +23,27 @@
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
+  html, body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
   body {
     font-family: 'Tajawal', sans-serif;
     background: var(--paper);
     color: var(--ink);
-    min-height: 100vh;
   }
 
   /* ===== HEADER ===== */
   .header {
     background: var(--ink);
     color: white;
-    padding: 28px 40px 22px;
+    padding: 28px 4vw 22px;
     position: relative;
     overflow: hidden;
+    width: 100%;
+    box-sizing: border-box;
   }
   .header::before {
     content: '\00BB \00AB';
@@ -87,7 +94,22 @@
   .header-sub span::before { content: '◆ '; color: var(--gold); font-size: 10px; }
 
   /* ===== LAYOUT ===== */
-  .page { max-width: 880px; margin: 0 auto; padding: 32px 24px 60px; }
+  .page { 
+    width: 100%;
+    max-width: 100%;
+    padding: 32px 4vw 60px;
+    box-sizing: border-box;
+  }
+
+  @media (min-width: 1200px) {
+    .page { padding: 40px 6vw 60px; }
+  }
+  @media (min-width: 1600px) {
+    .page { padding: 48px 10vw 60px; }
+  }
+  @media (max-width: 600px) {
+    .page { padding: 20px 3vw 40px; }
+  }
 
   /* ===== SECTION TITLE ===== */
   .sec-title {
@@ -190,7 +212,8 @@
     gap: 14px;
     margin-bottom: 10px;
   }
-  @media (max-width: 600px) { .patterns-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .patterns-grid { grid-template-columns: 1fr; } }
+  @media (min-width: 1400px) { .patterns-grid { grid-template-columns: 1fr 1fr 1fr; } }
 
   .pattern-card {
     border-radius: 12px;
@@ -346,7 +369,15 @@
     direction: rtl;
   }
 
-  /* ===== COMPARISON TABLE ===== */
+  .summary-table,
+  .compare-table,
+  .drill-block,
+  .rule-box,
+  .def-box,
+  .important-note {
+    width: 100%;
+    box-sizing: border-box;
+  }
   .compare-table {
     width: 100%;
     border-collapse: collapse;
@@ -383,12 +414,14 @@
   /* ===== FOOTER ===== */
   .footer {
     text-align: center;
-    padding: 20px;
+    padding: 20px 4vw;
     font-size: 12px;
     color: var(--slate);
     border-top: 1px solid var(--rule);
     margin-top: 40px;
     line-height: 2;
+    width: 100%;
+    box-sizing: border-box;
   }
   .footer strong { color: var(--ink); }
 
@@ -591,7 +624,7 @@
 <div class="header">
   <div class="header-top">
     <div>
-      <h1>درس <span>علامة التنصيص</span></h1>
+      <h1>مراجعة <span>علامة التنصيص</span></h1>
       <div class="header-sub">
         <span>الصف الخامس الأساسي</span>
         <span>الفصل الدراسي الثاني</span>

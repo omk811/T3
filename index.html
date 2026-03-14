@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>علامة التنصيص — الصف الخامس</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap');
+
+  :root {
+    --ink: #1a1a2e;
+    --paper: #fdf8f0;
+    --gold: #c8933a;
+    --gold-light: #f0d080;
+    --teal: #0d7377;
+    --teal-light: #e0f4f4;
+    --ruby: #9b2335;
+    --ruby-light: #fdeaec;
+    --slate: #4a5568;
+    --rule: #d4b896;
+    --highlight: #fff3cd;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Tajawal', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    min-height: 100vh;
+  }
+
+  /* ===== HEADER ===== */
+  .header {
+    background: var(--ink);
+    color: white;
+    padding: 28px 40px 22px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '\00BB \00AB';
+    position: absolute;
+    left: -10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 140px;
+    font-family: 'Amiri', serif;
+    color: rgba(200,147,58,0.12);
+    line-height: 1;
+    pointer-events: none;
+  }
+  .header-top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+    direction: rtl;
+    text-align: right;
+  }
+  .school-info {
+    font-size: 12px;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.9;
+    text-align: right;
+    direction: rtl;
+  }
+  .header h1 {
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+  }
+  .header h1 span { color: var(--gold-light); }
+  .header-sub {
+    margin-top: 6px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.6);
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    direction: rtl;
+    text-align: right;
+  }
+  .header-sub span::before { content: '◆ '; color: var(--gold); font-size: 10px; }
+
+  /* ===== LAYOUT ===== */
+  .page { max-width: 880px; margin: 0 auto; padding: 32px 24px 60px; }
+
+  /* ===== SECTION TITLE ===== */
+  .sec-title {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 12px;
+    margin: 36px 0 16px;
+    text-align: right;
+  }
+  .sec-num {
+    width: 38px; height: 38px;
+    background: var(--ink);
+    color: var(--gold-light);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px; font-weight: 900;
+    flex-shrink: 0;
+  }
+  .sec-title h2 {
+    font-size: 19px; font-weight: 800;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 3px;
+  }
+
+  /* ===== DEFINITION BOX ===== */
+  .def-box {
+    background: var(--ink);
+    color: white;
+    border-radius: 14px;
+    padding: 26px 30px;
+    margin-bottom: 18px;
+    position: relative;
+  }
+  .def-label {
+    font-size: 11px;
+    color: var(--gold-light);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    font-weight: 700;
+    text-align: right;
+    direction: rtl;
+  }
+  .def-text {
+    font-family: 'Amiri', serif;
+    font-size: 22px;
+    line-height: 1.8;
+    text-align: right;
+    direction: rtl;
+  }
+  .def-text .emphasis {
+    color: var(--gold-light);
+    font-weight: 700;
+  }
+  .sign-display {
+    font-size: 52px;
+    font-family: 'Amiri', serif;
+    color: var(--gold);
+    text-align: center;
+    letter-spacing: 10px;
+    margin: 10px 0 4px;
+    line-height: 1;
+  }
+  .sign-label {
+    text-align: center;
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 6px;
+  }
+
+  /* ===== RULE BOX ===== */
+  .rule-box {
+    border: 2px solid var(--rule);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-bottom: 14px;
+    background: white;
+    position: relative;
+  }
+  .rule-box .rule-icon {
+    position: absolute;
+    top: -14px; right: 18px;
+    background: white;
+    padding: 0 8px;
+    font-size: 20px;
+  }
+  .rule-box p {
+    font-size: 15px; line-height: 1.9;
+    font-family: 'Amiri', serif;
+    text-align: right;
+    direction: rtl;
+  }
+  .rule-box strong { color: var(--ruby); }
+
+  /* ===== PATTERN CARDS ===== */
+  .patterns-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 10px;
+  }
+  @media (max-width: 600px) { .patterns-grid { grid-template-columns: 1fr; } }
+
+  .pattern-card {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1.5px solid #e2d5c0;
+    background: white;
+  }
+  .pattern-card.full { grid-column: 1 / -1; }
+
+  .pattern-head {
+    background: var(--ink);
+    color: white;
+    padding: 10px 16px;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 10px;
+    text-align: right;
+  }
+  .pattern-num {
+    background: var(--gold);
+    color: var(--ink);
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 900;
+    flex-shrink: 0;
+  }
+  .pattern-head h3 { font-size: 14px; font-weight: 700; }
+
+  .pattern-body { padding: 14px 16px; text-align: right; direction: rtl; }
+  .pattern-key {
+    font-size: 11px;
+    color: var(--slate);
+    background: var(--teal-light);
+    border-radius: 6px;
+    padding: 4px 10px;
+    display: inline-block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    direction: rtl;
+  }
+  .pattern-example {
+    font-family: 'Amiri', serif;
+    font-size: 15.5px;
+    line-height: 2;
+    color: var(--ink);
+    border-right: 3px solid var(--gold);
+    padding-right: 12px;
+    margin-bottom: 6px;
+    text-align: right;
+    direction: rtl;
+  }
+  .pattern-example .tansees {
+    color: var(--ruby);
+    font-weight: 700;
+    unicode-bidi: embed;
+    direction: ltr;
+    display: inline;
+  }
+  .pattern-note {
+    font-size: 12px;
+    color: var(--slate);
+    background: var(--highlight);
+    border-radius: 6px;
+    padding: 6px 10px;
+    margin-top: 8px;
+  }
+  .pattern-note::before { content: '💡 '; }
+
+  /* ===== SUMMARY TABLE ===== */
+  .summary-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  }
+  .summary-table thead tr {
+    background: var(--ink);
+    color: white;
+  }
+  .summary-table th {
+    padding: 12px 16px;
+    text-align: right;
+    font-weight: 700;
+    font-size: 13px;
+  }
+  .summary-table td {
+    padding: 11px 16px;
+    border-bottom: 1px solid #ede5d8;
+    vertical-align: middle;
+    font-family: 'Amiri', serif;
+    font-size: 15px;
+    line-height: 1.7;
+    text-align: right;
+    direction: rtl;
+  }
+  .summary-table tr:nth-child(even) td { background: #fdf5e8; }
+  .summary-table tr:last-child td { border-bottom: none; }
+  .summary-table .num-cell {
+    font-family: 'Tajawal', sans-serif;
+    font-weight: 900;
+    color: var(--gold);
+    font-size: 16px;
+    width: 40px;
+    text-align: center;
+  }
+  .summary-table .pattern-cell { font-weight: 700; color: var(--ink); }
+  .summary-table .key-cell {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 13px;
+    direction: rtl;
+  }
+  .key-pill {
+    background: var(--ink);
+    color: var(--gold-light);
+    border-radius: 6px;
+    padding: 3px 10px;
+    font-size: 12.5px;
+    font-family: 'Amiri', serif;
+    white-space: nowrap;
+  }
+
+  /* ===== IMPORTANT NOTE ===== */
+  .important-note {
+    background: var(--ruby-light);
+    border: 2px solid var(--ruby);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin: 24px 0 10px;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 14px;
+    align-items: flex-start;
+    text-align: right;
+  }
+  .important-note .icon { font-size: 26px; flex-shrink: 0; margin-top: 2px; }
+  .important-note h4 {
+    font-size: 15px; font-weight: 800;
+    color: var(--ruby);
+    margin-bottom: 6px;
+    text-align: right;
+    direction: rtl;
+  }
+  .important-note p {
+    font-size: 14px;
+    line-height: 1.9;
+    font-family: 'Amiri', serif;
+    text-align: right;
+    direction: rtl;
+  }
+
+  /* ===== COMPARISON TABLE ===== */
+  .compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  }
+  .compare-table thead tr { background: var(--teal); color: white; }
+  .compare-table th { padding: 12px 16px; text-align: right; font-weight: 700; }
+  .compare-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #d4e8e8;
+    font-family: 'Amiri', serif;
+    font-size: 15px;
+    line-height: 1.7;
+    vertical-align: middle;
+    text-align: right;
+    direction: rtl;
+  }
+  .compare-table tr:nth-child(even) td { background: var(--teal-light); }
+  .compare-table tr:last-child td { border-bottom: none; }
+  .compare-table .sign { font-size: 18px; font-weight: 700; color: var(--ruby); text-align: center; }
+  .compare-table .highlighted { background: #fff3cd !important; font-weight: 700; color: var(--ruby); }
+
+  /* ===== DIVIDER ===== */
+  .divider {
+    height: 2px;
+    background: linear-gradient(to left, transparent, var(--rule), transparent);
+    margin: 30px 0;
+  }
+
+  /* ===== FOOTER ===== */
+  .footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    color: var(--slate);
+    border-top: 1px solid var(--rule);
+    margin-top: 40px;
+    line-height: 2;
+  }
+  .footer strong { color: var(--ink); }
+
+  /* ===== DRILLS ===== */
+  .drill-block {
+    border: 1.5px solid #e2d5c0;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 18px;
+    background: white;
+  }
+  .drill-head {
+    background: var(--ink);
+    color: white;
+    padding: 11px 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    direction: rtl;
+    text-align: right;
+  }
+  .drill-num {
+    background: var(--gold);
+    color: var(--ink);
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; font-weight: 900;
+    flex-shrink: 0;
+  }
+  .drill-body {
+    padding: 16px 20px;
+    direction: rtl;
+    text-align: right;
+  }
+  .drill-item {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 12px;
+    direction: rtl;
+  }
+  .drill-letter {
+    background: var(--gold);
+    color: var(--ink);
+    width: 26px; height: 26px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 900;
+    flex-shrink: 0;
+    font-family: 'Tajawal', sans-serif;
+  }
+  .drill-text {
+    font-family: 'Amiri', serif;
+    font-size: 16px;
+    line-height: 1.9;
+    color: var(--ink);
+    flex: 1;
+  }
+  .drill-line {
+    font-family: 'Amiri', serif;
+    font-size: 15px;
+    color: var(--slate);
+    margin-top: 10px;
+    border-bottom: 1px dashed var(--rule);
+    padding-bottom: 6px;
+  }
+  .drill-quote {
+    font-family: 'Amiri', serif;
+    font-size: 17px;
+    line-height: 2;
+    background: var(--highlight);
+    border-right: 4px solid var(--gold);
+    padding: 10px 16px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    direction: rtl;
+    text-align: right;
+  }
+  .choices-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 10px 0 10px 0;
+    direction: rtl;
+  }
+  .choices-col {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 10px 0;
+    direction: rtl;
+  }
+  .choice {
+    font-family: 'Amiri', serif;
+    font-size: 15px;
+    padding: 7px 14px;
+    border: 1.5px solid #ddd;
+    border-radius: 8px;
+    background: #fafafa;
+    color: var(--ink);
+    direction: rtl;
+  }
+  .correct-choice {
+    border-color: var(--teal);
+    background: var(--teal-light);
+    color: var(--teal);
+    font-weight: 700;
+  }
+  .drill-answer {
+    background: #f0faf0;
+    border-top: 2px dashed #a8d8a8;
+    padding: 14px 20px;
+    direction: rtl;
+    text-align: right;
+  }
+  .answer-label {
+    font-size: 13px;
+    font-weight: 800;
+    color: #2d7a2d;
+    margin-bottom: 8px;
+    font-family: 'Tajawal', sans-serif;
+  }
+  .answer-item {
+    font-family: 'Amiri', serif;
+    font-size: 15.5px;
+    line-height: 2;
+    color: var(--ink);
+    padding-right: 10px;
+    border-right: 3px solid #a8d8a8;
+    margin-bottom: 4px;
+  }
+  .exam-style { box-shadow: 0 4px 20px rgba(13,115,119,0.15); }
+
+  /* ===== DETAILS / DROPDOWN ANSWER ===== */
+  .drill-answer-details {
+    border-top: 2px dashed #a8d8a8;
+    direction: rtl;
+  }
+  .drill-answer-details summary {
+    padding: 12px 20px;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    color: #2d7a2d;
+    background: #f0faf0;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    user-select: none;
+    direction: rtl;
+    text-align: right;
+    transition: background 0.2s;
+  }
+  .drill-answer-details summary::-webkit-details-marker { display: none; }
+  .drill-answer-details summary::before {
+    content: '▼';
+    font-size: 11px;
+    transition: transform 0.25s;
+    display: inline-block;
+    margin-left: 4px;
+    color: #2d7a2d;
+  }
+  .drill-answer-details[open] summary::before {
+    transform: rotate(180deg);
+  }
+  .drill-answer-details[open] summary {
+    background: #d4f0d4;
+  }
+  .drill-answer-details summary:hover {
+    background: #dff5df;
+  }
+  .drill-answer-details .drill-answer {
+    border-top: none;
+    animation: slideDown 0.25s ease;
+  }
+  @keyframes slideDown {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ===== PRINT ===== */
+  @media print {
+    .header { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    .def-box, .pattern-head, .summary-table thead tr, .compare-table thead tr {
+      print-color-adjust: exact; -webkit-print-color-adjust: exact;
+    }
+    body { font-size: 13px; }
+    .page { padding: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-top">
+    <div>
+      <h1>درس <span>علامة التنصيص</span></h1>
+      <div class="header-sub">
+        <span>الصف الخامس الأساسي</span>
+        <span>الفصل الدراسي الثاني</span>
+        <span>المحور السادس — حكايات وقصص من العالم</span>
+      </div>
+    </div>
+    <div class="school-info">
+      إعداد: أ. خليل البلوشي<br>
+      مدرسة سعد بن معاذ للتعليم الأساسي<br>
+      سلطنة عُمان — وزارة التربية والتعليم
+    </div>
+  </div>
+</div>
+
+<div class="page">
+
+  <!-- ===== 1. التعريف ===== -->
+  <div class="sec-title">
+    <div class="sec-num">١</div>
+    <h2>تعريف علامة التنصيص</h2>
+  </div>
+
+  <div class="def-box">
+    <div class="def-label">القاعدة الأساسية</div>
+    <div class="sign-display">&#x202A;‪&raquo;‬ ‪&laquo;‬&#x202C;</div>
+    <div class="sign-label">هكذا تُرسم علامة التنصيص في الكتابة العربية</div>
+    <div class="def-text">
+      تأتي علامة التنصيص لـ <span class="emphasis">حصر الكلام المنقول بنصّه</span>،
+      أي عندما ننقل كلام شخص ما دون أي تغيير في ألفاظه.
+    </div>
+  </div>
+
+  <div class="rule-box">
+    <span class="rule-icon">📌</span>
+    <p>
+      <strong>كيف تُوضع؟</strong> تُفتح العلامة ‪&raquo;‬ قبل أول كلمة من الكلام المنقول مباشرةً،
+      وتُغلق العلامة ‪&laquo;‬ بعد آخر كلمة منه مباشرةً،
+      كما في قوله ﷺ: ‪&raquo;‬إنما الأعمالُ بالنيات‪&laquo;‬.
+    </p>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ===== 2. الأنماط ===== -->
+  <div class="sec-title">
+    <div class="sec-num">٢</div>
+    <h2>أنماط علامة التنصيص — سبعة أنماط من الكتاب</h2>
+  </div>
+
+  <div class="patterns-grid">
+
+    <!-- نمط 1 -->
+    <div class="pattern-card">
+      <div class="pattern-head">
+        <div class="pattern-num">١</div>
+        <h3>كلام منقول عن النبي ﷺ</h3>
+      </div>
+      <div class="pattern-body">
+        <div class="pattern-key">قال رسول الله ﷺ: ‪&raquo;‬ ‪&laquo;‬</div>
+        <div class="pattern-example">
+          قال رسول الله ﷺ: <span class="tansees">‪&raquo;‬</span>إنما الأعمالُ بالنيات<span class="tansees">‪&laquo;‬</span>.
+        </div>
+        <div class="pattern-example">
+          قال رسول الله ﷺ: <span class="tansees">‪&raquo;‬</span>من غشّنا فليس منا<span class="tansees">‪&laquo;‬</span>.
+        </div>
+        <div class="pattern-example">
+          قال رسول الله ﷺ: <span class="tansees">‪&raquo;‬</span>تبسُّمك في وجه أخيك صدقةٌ<span class="tansees">‪&laquo;‬</span>.
+        </div>
+        <div class="pattern-note">أكثر الأنماط ورودًا في تدريبات الكتاب.</div>
+      </div>
+    </div>
+
+    <!-- نمط 2 -->
+    <div class="pattern-card">
+      <div class="pattern-head">
+        <div class="pattern-num">٢</div>
+        <h3>كلام صحابي أو شخصية تاريخية</h3>
+      </div>
+      <div class="pattern-body">
+        <div class="pattern-key">قال عمر / قال علي ﵁: ‪&raquo;‬ ‪&laquo;‬</div>
+        <div class="pattern-example">
+          قال عمر بن الخطاب ﵁: <span class="tansees">‪&raquo;‬</span>علِّموا أولادَكم الرمايةَ والسباحةَ وركوبَ الخيل<span class="tansees">‪&laquo;‬</span>.
+        </div>
+        <div class="pattern-note">القائل شخص معروف بالاسم، والكلام منقول حرفيًا.</div>
+      </div>
+    </div>
+
+    <!-- نمط 3 -->
+    <div class="pattern-card">
+      <div class="pattern-head">
+        <div class="pattern-num">٣</div>
+        <h3>كلام أديب أو حكيم</h3>
+      </div>
+      <div class="pattern-body">
+        <div class="pattern-key">قال أحد الأدباء / قال الشاعر: ‪&raquo;‬ ‪&laquo;‬</div>
+        <div class="pattern-example">
+          قال أحد الأدباء: <span class="tansees">‪&raquo;‬</span>بالجدِّ تُكتسب المعالي<span class="tansees">‪&laquo;‬</span>.
+        </div>
+        <div class="pattern-note">القائل قد يكون مجهولًا أو معروفًا؛ والمهم أن الكلام منقول بنصه.</div>
+      </div>
+    </div>
+
+    <!-- نمط 4 -->
+    <div class="pattern-card">
+      <div class="pattern-head">
+        <div class="pattern-num">٤</div>
+        <h3>حوار في قصة أو حكاية</h3>
+      </div>
+      <div class="pattern-body">
+        <div class="pattern-key">فقال: ‪&raquo;‬ ‪&laquo;‬ ... فأجاب: ‪&raquo;‬ ‪&laquo;‬</div>
+        <div class="pattern-example">
+          فقال له: <span class="tansees">‪&raquo;‬</span>أريد أن أصنع ختمًا أستخدمه في معاملاتي<span class="tansees">‪&laquo;‬</span>.
+        </div>
+        <div class="pattern-example">
+          فقال جحا: <span class="tansees">‪&raquo;‬</span>لا بأس<span class="tansees">‪&laquo;‬</span>.
+        </div>
+        <div class="pattern-note">في الحوار يتكرر فتح التنصيص وإغلاقه مع كل شخص يتكلم.</div>
+      </div>
+    </div>
+
+    <!-- نمط 5 -->
+    <div class="pattern-card">
+      <div class="pattern-head">
+        <div class="pattern-num">٥</div>
+        <h3>جملة استفهامية داخل التنصيص</h3>
+      </div>
+      <div class="pattern-body">
+        <div class="pattern-key">: ‪&raquo;‬...؟‪&laquo;‬ أو ‪&raquo;‬...؟!‪&laquo;‬</div>
+        <div class="pattern-example">
+          قال جحا: <span class="tansees">‪&raquo;‬</span>كم يُكلِّف الحرفُ الواحد؟<span class="tansees">‪&laquo;‬</span>
+        </div>
+        <div class="pattern-example">
+          قال الصانعُ بدهشة: <span class="tansees">‪&raquo;‬</span>ما هذا الاسم؟!<span class="tansees">‪&laquo;‬</span>
+        </div>
+        <div class="pattern-note">علامة الاستفهام تُوضع داخل التنصيص قبل إغلاقه.</div>
+      </div>
+    </div>
+
+    <!-- نمط 6 -->
+    <div class="pattern-card">
+      <div class="pattern-head">
+        <div class="pattern-num">٦</div>
+        <h3>حكمة أو مثل مشهور</h3>
+      </div>
+      <div class="pattern-body">
+        <div class="pattern-key">القائلة: ‪&raquo;‬ ‪&laquo;‬ / المثل القائل: ‪&raquo;‬ ‪&laquo;‬</div>
+        <div class="pattern-example">
+          هل تعرف مصدر الحكمة القائلة: <span class="tansees">‪&raquo;‬</span>عِشْ قانعًا وعاشر الناسَ متواضعًا<span class="tansees">‪&laquo;‬</span>؟
+        </div>
+        <div class="pattern-note">لاحظ: علامة الاستفهام هنا خارج التنصيص لأنها تخص الجملة كلها لا الكلام المنقول.</div>
+      </div>
+    </div>
+
+    <!-- نمط 7 — full width -->
+    <div class="pattern-card full">
+      <div class="pattern-head">
+        <div class="pattern-num">٧</div>
+        <h3>كلام منقول في وسط الجملة — ثم تكمل الجملة بعده</h3>
+      </div>
+      <div class="pattern-body">
+        <div class="pattern-key">فقال [وصف]: ‪&raquo;‬ ‪&laquo;‬ ثم عاد / ثم انطلق</div>
+        <div class="pattern-example">
+          نظر إليّ أخي مرةً، فقال ناصحًا: <span class="tansees">‪&raquo;‬</span>يا أخي، صادق من ترى فيه الصدق<span class="tansees">‪&laquo;‬</span>.
+        </div>
+        <div class="pattern-example">
+          قال له جحا مسرعًا: <span class="tansees">‪&raquo;‬</span>توقف... توقف... من فضلك ضع النقطةَ الآن على آخر السين<span class="tansees">‪&laquo;‬</span>.. فضحك الصانع.
+        </div>
+        <div class="pattern-note">التنصيص يُغلق بعد انتهاء كلام الشخص، ثم تكمل الجملة السردية خارجه.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ===== 3. الجدول التلخيصي ===== -->
+  <div class="sec-title">
+    <div class="sec-num">٣</div>
+    <h2>جدول تلخيصي — الأنماط السبعة دفعةً واحدة</h2>
+  </div>
+
+  <table class="summary-table">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>النمط</th>
+        <th>مفتاح التعرف</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num-cell">١</td>
+        <td class="pattern-cell">كلام النبي ﷺ</td>
+        <td class="key-cell"><span class="key-pill">قال رسول الله ﷺ: ‪&raquo;‬ ‪&laquo;‬</span></td>
+      </tr>
+      <tr>
+        <td class="num-cell">٢</td>
+        <td class="pattern-cell">كلام صحابي أو شخصية تاريخية</td>
+        <td class="key-cell"><span class="key-pill">قال عمر / قال علي ﵁: ‪&raquo;‬ ‪&laquo;‬</span></td>
+      </tr>
+      <tr>
+        <td class="num-cell">٣</td>
+        <td class="pattern-cell">كلام أديب أو حكيم</td>
+        <td class="key-cell"><span class="key-pill">قال أحد الأدباء / الشاعر: ‪&raquo;‬ ‪&laquo;‬</span></td>
+      </tr>
+      <tr>
+        <td class="num-cell">٤</td>
+        <td class="pattern-cell">حوار في قصة أو حكاية</td>
+        <td class="key-cell"><span class="key-pill">فقال: ‪&raquo;‬ ‪&laquo;‬ ... فأجاب: ‪&raquo;‬ ‪&laquo;‬</span></td>
+      </tr>
+      <tr>
+        <td class="num-cell">٥</td>
+        <td class="pattern-cell">جملة استفهامية منقولة</td>
+        <td class="key-cell"><span class="key-pill">: ‪&raquo;‬...؟‪&laquo;‬ أو ‪&raquo;‬...؟!‪&laquo;‬</span></td>
+      </tr>
+      <tr>
+        <td class="num-cell">٦</td>
+        <td class="pattern-cell">حكمة أو مثل مشهور</td>
+        <td class="key-cell"><span class="key-pill">القائلة: ‪&raquo;‬ ‪&laquo;‬ / المثل: ‪&raquo;‬ ‪&laquo;‬</span></td>
+      </tr>
+      <tr>
+        <td class="num-cell">٧</td>
+        <td class="pattern-cell">كلام في وسط الجملة</td>
+        <td class="key-cell"><span class="key-pill">فقال [وصف]: ‪&raquo;‬ ‪&laquo;‬ ثم تكمل الجملة</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="important-note" style="margin-top:20px;">
+    <div class="icon">⭐</div>
+    <div>
+      <h4>القاعدة الجامعة التي لا تتغير:</h4>
+      <p>
+        في كل هذه الأنماط السبعة — القاعدة واحدة لا تتغير:
+        <strong style="color:var(--ruby);">كلام منقول بنصّه = نضع ‪&raquo;‬ ‪&laquo;‬</strong><br>
+        ما يتغير فقط هو موقع القائل وطبيعة الكلام. فإذا رأيتَ فعل قول (قال، تقول، فقال، قالت...)
+        وبعده كلام حرفي — فهذا موضع علامة التنصيص.
+      </p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ===== 4. الفرق بين علامات الترقيم ===== -->
+  <div class="sec-title">
+    <div class="sec-num">٤</div>
+    <h2>الفرق بين علامة التنصيص وغيرها من علامات الترقيم</h2>
+  </div>
+
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th>العلامة</th>
+        <th>الرمز</th>
+        <th>متى تُستخدم؟</th>
+        <th>مثال</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="highlighted">التنصيص</td>
+        <td class="sign highlighted">‪&raquo;‬ ‪&laquo;‬</td>
+        <td>لحصر الكلام المنقول بنصّه</td>
+        <td style="font-family:'Amiri',serif;font-size:15px;">قال ﷺ: ‪&raquo;‬الصدق يهدي إلى البر‪&laquo;‬.</td>
+      </tr>
+      <tr>
+        <td>الفاصلة</td>
+        <td class="sign">،</td>
+        <td>للفصل بين الجمل القصيرة أو العناصر المتعددة</td>
+        <td style="font-family:'Amiri',serif;font-size:15px;">جاء خالد، وذهب سالم.</td>
+      </tr>
+      <tr>
+        <td>الفاصلة المنقوطة</td>
+        <td class="sign">؛</td>
+        <td>الجملة الثانية سببٌ للأولى</td>
+        <td style="font-family:'Amiri',serif;font-size:15px;">أحب القراءة؛ لأنها تنير العقل.</td>
+      </tr>
+      <tr>
+        <td>القوسان</td>
+        <td class="sign">( )</td>
+        <td>للاعتراض أو الإيضاح</td>
+        <td style="font-family:'Amiri',serif;font-size:15px;">جحا (وكان ذكيًا) أجاب فورًا.</td>
+      </tr>
+      <tr>
+        <td>النقطتان الرأسيتان</td>
+        <td class="sign">:</td>
+        <td>قبل القول أو التفصيل أو التعداد</td>
+        <td style="font-family:'Amiri',serif;font-size:15px;">قال المعلم: ادرسوا جيدًا.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ===== 5. تنبيهات مهمة ===== -->
+  <div class="divider"></div>
+  <div class="sec-title">
+    <div class="sec-num">٥</div>
+    <h2>تنبيهات مهمة للطالب</h2>
+  </div>
+
+  <div class="rule-box" style="margin-bottom:12px;">
+    <span class="rule-icon">⚠️</span>
+    <p>
+      <strong>شكل العلامة الصحيح:</strong> تُكتب <strong>‪&raquo;‬ ‪&laquo;‬</strong> وليس " " —
+      الشكل العربي للتنصيص يختلف عن الشكل الأجنبي. احرص دائمًا على رسمها بشكلها الصحيح في الكتابة العربية.
+    </p>
+  </div>
+
+  <div class="rule-box" style="margin-bottom:12px;">
+    <span class="rule-icon">⚠️</span>
+    <p>
+      <strong>النقطتان الرأسيتان ( : ) قبل التنصيص:</strong>
+      لا بد أن يسبق التنصيصَ نقطتانِ رأسيتان بعد فعل القول دائمًا:
+      قال: ‪&raquo;‬...‪&laquo;‬ — ولا تُحذف النقطتان.
+    </p>
+  </div>
+
+  <div class="rule-box" style="margin-bottom:12px;">
+    <span class="rule-icon">⚠️</span>
+    <p>
+      <strong>الكلام المنقول = حرفيٌّ تمامًا:</strong>
+      إذا نقلتَ كلام شخص بأسلوبك الخاص (أي غيّرت الألفاظ) — فلا تُوضع علامة التنصيص.
+      مثال: قال جحا إنه يريد صنع ختم. (هنا لا تنصيص لأنه أسلوب غير مباشر.)
+    </p>
+  </div>
+
+  <div class="rule-box">
+    <span class="rule-icon">⚠️</span>
+    <p>
+      <strong>موضع علامة الاستفهام أو التعجب:</strong>
+      إذا كان الكلام المنقول سؤالًا أو تعجبًا، تُوضع ؟ أو ! <strong>داخل</strong> التنصيص قبل إغلاقه:
+      قال: ‪&raquo;‬ما هذا؟!‪&laquo;‬ — وليس: قال: ‪&raquo;‬ما هذا‪&laquo;‬؟!
+    </p>
+  </div>
+
+
+  <!-- ===== 6. التدريبات ===== -->
+  <div class="divider"></div>
+  <div class="sec-title">
+    <div class="sec-num">٦</div>
+    <h2>التدريبات التطبيقية</h2>
+  </div>
+
+  <!-- تدريب 1 -->
+  <div class="drill-block">
+    <div class="drill-head">
+      <span class="drill-num">١</span>
+      <span>ضع علامة التنصيص في موضعها المناسب فيما يأتي:</span>
+    </div>
+    <div class="drill-body">
+      <div class="drill-item">
+        <span class="drill-letter">أ</span>
+        <span class="drill-text">قال رسول الله ﷺ: من غشَّنا فليس منا.</span>
+      </div>
+      <div class="drill-item">
+        <span class="drill-letter">ب</span>
+        <span class="drill-text">قال عمر بن الخطاب ﵁: علِّموا أولادَكم الرمايةَ والسباحةَ وركوبَ الخيل.</span>
+      </div>
+      <div class="drill-item">
+        <span class="drill-letter">ج</span>
+        <span class="drill-text">قال أحد الأدباء: بالجدِّ تُكتسب المعالي.</span>
+      </div>
+      <div class="drill-item">
+        <span class="drill-letter">د</span>
+        <span class="drill-text">قال رسول الله ﷺ: تبسُّمك في وجه أخيك صدقة.</span>
+      </div>
+      <div class="drill-item">
+        <span class="drill-letter">هـ</span>
+        <span class="drill-text">نظر إليّ أخي مرةً، فقال ناصحًا: يا أخي، صادق من ترى فيه الصدق.</span>
+      </div>
+      <div class="drill-item">
+        <span class="drill-letter">و</span>
+        <span class="drill-text">قال الصانعُ بدهشة: ما هذا الاسم؟!</span>
+      </div>
+    </div>
+    <details class="drill-answer-details">
+      <summary>✅ اضغط لعرض الإجابة النموذجية</summary>
+      <div class="drill-answer">
+        <div class="answer-item">أ — قال رسول الله ﷺ: ‪&raquo;‬من غشَّنا فليس منا‪&laquo;‬.</div>
+        <div class="answer-item">ب — قال عمر بن الخطاب ﵁: ‪&raquo;‬علِّموا أولادَكم الرمايةَ والسباحةَ وركوبَ الخيل‪&laquo;‬.</div>
+        <div class="answer-item">ج — قال أحد الأدباء: ‪&raquo;‬بالجدِّ تُكتسب المعالي‪&laquo;‬.</div>
+        <div class="answer-item">د — قال رسول الله ﷺ: ‪&raquo;‬تبسُّمك في وجه أخيك صدقة‪&laquo;‬.</div>
+        <div class="answer-item">هـ — فقال ناصحًا: ‪&raquo;‬يا أخي، صادق من ترى فيه الصدق‪&laquo;‬.</div>
+        <div class="answer-item">و — قال الصانعُ بدهشة: ‪&raquo;‬ما هذا الاسم؟!‪&laquo;‬</div>
+      </div>
+    </details>
+  </div>
+
+  <!-- تدريب 2 -->
+  <div class="drill-block">
+    <div class="drill-head">
+      <span class="drill-num">٢</span>
+      <span>اختر الإجابة الصحيحة:</span>
+    </div>
+    <div class="drill-body">
+      <div class="drill-item">
+        <span class="drill-letter">أ</span>
+        <span class="drill-text">العلامة التي تُرسم لحصر الكلام المنقول بنصّه هي:</span>
+      </div>
+      <div class="choices-row">
+        <div class="choice">١) الفاصلة ،</div>
+        <div class="choice">٢) ‪&raquo;‬ التنصيص ‪&laquo;‬</div>
+        <div class="choice">٣) الفاصلة المنقوطة ؛</div>
+        <div class="choice">٤) القوس ( )</div>
+      </div>
+      <div class="drill-item" style="margin-top:14px;">
+        <span class="drill-letter">ب</span>
+        <span class="drill-text">في أيٍّ من الجمل الآتية وُضعت علامة التنصيص في موضعها الصحيح؟</span>
+      </div>
+      <div class="choices-col">
+        <div class="choice">١) قال ﷺ ‪&raquo;‬الصدق يهدي إلى البر‪&laquo;‬</div>
+        <div class="choice">٢) قال ﷺ: ‪&raquo;‬الصدق يهدي إلى البر‪&laquo;‬.</div>
+        <div class="choice">٣) ‪&raquo;‬قال ﷺ: الصدق يهدي إلى البر‪&laquo;‬</div>
+        <div class="choice">٤) قال ﷺ: الصدق يهدي إلى البر.</div>
+      </div>
+    </div>
+    <details class="drill-answer-details">
+      <summary>✅ اضغط لعرض الإجابة النموذجية</summary>
+      <div class="drill-answer">
+        <div class="answer-item">أ — الإجابة: ٢) التنصيص ‪&raquo;‬ ‪&laquo;‬</div>
+        <div class="answer-item">ب — الإجابة: ٢) قال ﷺ: ‪&raquo;‬الصدق يهدي إلى البر‪&laquo;‬. &nbsp; <span style="font-size:13px;color:var(--slate);">(لأن النقطتين : موجودتان قبل التنصيص)</span></div>
+      </div>
+    </details>
+  </div>
+
+  <!-- تدريب 3 -->
+  <div class="drill-block">
+    <div class="drill-head">
+      <span class="drill-num">٣</span>
+      <span>أكمل الجمل الآتية:</span>
+    </div>
+    <div class="drill-body">
+      <div class="drill-item">
+        <span class="drill-letter">أ</span>
+        <span class="drill-text">تأتي علامة التنصيص لحصر الكلام المنقول .........................</span>
+      </div>
+      <div class="drill-item">
+        <span class="drill-letter">ب</span>
+        <span class="drill-text">ترسم علامة التنصيص هكذا: .........................</span>
+      </div>
+      <div class="drill-item">
+        <span class="drill-letter">ج</span>
+        <span class="drill-text">إذا كان الكلام المنقول سؤالاً، تُوضع علامة الاستفهام ......................... التنصيص.</span>
+      </div>
+    </div>
+    <details class="drill-answer-details">
+      <summary>✅ اضغط لعرض الإجابة النموذجية</summary>
+      <div class="drill-answer">
+        <div class="answer-item">أ — بنصّه.</div>
+        <div class="answer-item">ب — ‪&raquo; &laquo;‬</div>
+        <div class="answer-item">ج — داخل.</div>
+      </div>
+    </details>
+  </div>
+
+  <!-- تدريب 4 -->
+  <div class="drill-block">
+    <div class="drill-head">
+      <span class="drill-num">٤</span>
+      <span>اذكر موضع رسم علامة التنصيص في الجملة الآتية:</span>
+    </div>
+    <div class="drill-body">
+      <div class="drill-quote">قال المعلم: ‪&raquo;‬الرياضة تقوّي الجسم وتصفّي الذهن‪&laquo;‬.</div>
+      <div class="drill-line">الجواب: .............................................................................................................................................</div>
+    </div>
+    <details class="drill-answer-details">
+      <summary>✅ اضغط لعرض الإجابة النموذجية</summary>
+      <div class="drill-answer">
+        <div class="answer-item">تُوضع علامة التنصيص ‪&raquo;‬ قبل كلمة (الرياضة) مباشرةً، وتُغلق ‪&laquo;‬ بعد كلمة (الذهن) مباشرةً.</div>
+      </div>
+    </details>
+  </div>
+
+  <!-- تدريب 5 — على نمط الاختبار النهائي -->
+  <div class="drill-block exam-style">
+    <div class="drill-head" style="background: var(--teal);">
+      <span class="drill-num" style="background:white; color:var(--teal);">٥</span>
+      <span>🎯 على نمط الاختبار النهائي</span>
+    </div>
+    <div class="drill-body">
+      <div class="drill-item">
+        <span class="drill-letter">أ</span>
+        <span class="drill-text">علامة الترقيم التي تُرسم لحصر الكلام المنقول بنصّه هي ......................... (أكمل).</span>
+      </div>
+      <div class="drill-item">
+        <span class="drill-letter">ب</span>
+        <span class="drill-text">ضع علامة التنصيص في موضعها المناسب:</span>
+      </div>
+      <div style="margin-right: 32px; margin-top:8px;">
+        <div class="drill-item"><span class="drill-letter">١</span><span class="drill-text">قال رسول الله ﷺ: إنما الأعمال بالنيات.</span></div>
+        <div class="drill-item"><span class="drill-letter">٢</span><span class="drill-text">هل تعرف مصدر الحكمة القائلة: عِشْ قانعًا وعاشر الناس متواضعًا؟</span></div>
+        <div class="drill-item"><span class="drill-letter">٣</span><span class="drill-text">قال جحا للصانع: اصنع لنا ختمًا باسم خسن.</span></div>
+      </div>
+    </div>
+    <details class="drill-answer-details">
+      <summary>✅ اضغط لعرض الإجابة النموذجية</summary>
+      <div class="drill-answer">
+        <div class="answer-item">أ — التنصيص.</div>
+        <div class="answer-item">ب١ — قال رسول الله ﷺ: ‪&raquo;‬إنما الأعمال بالنيات‪&laquo;‬.</div>
+        <div class="answer-item">ب٢ — هل تعرف مصدر الحكمة القائلة: ‪&raquo;‬عِشْ قانعًا وعاشر الناس متواضعًا‪&laquo;‬؟</div>
+        <div class="answer-item">ب٣ — قال جحا للصانع: ‪&raquo;‬اصنع لنا ختمًا باسم خسن‪&laquo;‬.</div>
+      </div>
+    </details>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <strong>إعداد: أ. خليل البلوشي</strong> — مدرسة سعد بن معاذ للتعليم الأساسي<br>
+  مادة لغتي الجميلة — الصف الخامس الأساسي — الفصل الدراسي الثاني<br>
+  سلطنة عُمان — وزارة التربية والتعليم
+</div>
+
+</body>
+</html>
